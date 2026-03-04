@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!--
+      Need a visual blank slate?
+      Remove all code in `styles.css`!
+    -->
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <header> 
+    <h1>Biblioteca de Alexandria</h1>
+    
+    <nav>
+    <a href="#">Livros</a>
+    <a href="">Carrinho</a>
+    </nav>
+
+  </header>
+    <main>
+      
+      <form id="meuForm">
+     <div class="form">
+      <h1>Cadastro de livro</h1>
+      <div class="form-input">
+      <input type="text" placeholder="Título" name='titulo'>
+      <input type="date" name="data">
+      <input type="text" placeholder="Autor" name="autor">
+      <input type="text" placeholder="Gênero" name="genero">
+      <input type="number" min="0"  placeholder="Preço" name="preco">
+    </div>
+      <button type="submit">Salvar</button>
+     </div>
+    </form>
+    </main>
+  </body>
+</html>
